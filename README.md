@@ -17,7 +17,7 @@ Everything runs in the [Emma 02](https://www.emma02.hobby-site.com/) emulator, a
 
 ### Cave Rescue (`AI Generated/Cave Rescue/`)
 
-An original cave-rescue action game based on H.E.R.O for the COMX-35. The directory includes assembly source (`CAVE.ASM`), executable (`CAVE.comx`), disk image (`CAVE.img`), and `CAVE_RESCUE_Guide.pdf`.
+An original cave-rescue action game based on H.E.R.O for the COMX-35. The directory includes assembly source (`CAVE.ASM`), executable (`CAVE.comx`), disk image (`CAVE.img`), and `CAVE_RESCUE_Guide.pdf` for the player guide.
 
 - **To run:** load `CAVE.comx` and call `@4500`.
 - See `CAVE_RESCUE_Guide.pdf` for the player guide.
@@ -38,6 +38,13 @@ An original chess program for the COMX-35. The directory includes assembly sourc
 
 - **To run:** load `GAMBIT.comx` and call `@4500`.
 - See `GAMBIT_Guide.pdf` for the player guide.
+
+### Gammon (`AI Generated/Gammon/`)
+
+A COMX-35 backgammon game. The directory includes assembly source (`GAMMON.ASM`), executable (`GAMMON.comx`), disk image (`GAMMON.img`), and `GAMMON_Guide.pdf`.
+
+- **To run:** load `GAMMON.comx` and call `@4500`.
+- See `GAMMON_Guide.pdf` for the player guide.
 
 ### Grand Circuit (`AI Generated/Grand Circuit/`)
 
@@ -79,7 +86,7 @@ A COMX-35 recreation of **Manic Miner**. The directory contains the executable `
 
 ### Orbital War (`AI Generated/Orbital War/`)
 
-A COMX-35 space strategy game. The directory includes the assembly source, executable, disk image, and player guide.
+A COMX-35 space strategy game. The directory includes assembly source, executable, disk image, and player guide.
 
 ### The Oregon Trail (`AI Generated/Oregon Trail/`)
 
@@ -130,4 +137,4 @@ A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`T
 
 ## Legal
 
-The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source. The remaining projects are fan recreations or original software; their rights belong to their respective creators and rights holders.
+The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source.
