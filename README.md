@@ -178,6 +178,8 @@ A COMX-35 Snake arcade game written in 1802 machine code. The directory includes
 - **To run:** load `SNAKE.comx` and call `@4500`.
 - See `SNAKE Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="SNAKE_game" src="https://github.com/user-attachments/assets/73594f32-c051-4c4b-b942-c4885d817e1e" />
+
 ### Space Rocks (`AI Generated/Space Rocks/`)
 
 An original rock-blasting arcade game for the COMX-35, written in 1802 machine code using A18 assembly syntax. The directory includes source (`SPROCKS.ASM`), executable (`SPROCKS.comx`), disk image (`SPROCKS.img`), and `SPROCKS_Guide.pdf`.
