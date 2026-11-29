@@ -4455,7 +4455,7 @@ MK2
         LBR     MN1
 MK3     GLO     R9
         ANI     0DFH
-        XRI     'F'
+        XRI     'A'
         LBNZ    MK4
         LDI     HIGH (AUTOF)
         PHI     RA
@@ -4968,7 +4968,7 @@ TX19     TEXT    "M           SOUND ON/OFF"
         BYTE    0
 TX20     TEXT    "ESC         QUIT"
         BYTE    0
-TX21     TEXT    "F           AUTO FIRE ON/OFF"
+TX21     TEXT    "A           AUTO FIRE ON/OFF"
         BYTE    0
 TX22     TEXT    "SPACE       START"
         BYTE    0
