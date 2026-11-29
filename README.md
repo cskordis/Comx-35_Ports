@@ -69,7 +69,7 @@ A lunar-landing game for the COMX-35. The directory includes assembly source (`L
 - **To run:** load `LANDER.comx` and follow the instructions in `LANDER_Guide.pdf`.
 - See `LANDER_Guide.pdf` for the player guide.
 
-### Lantern Deep (`AI Generated/Lattern/`)
+### Lantern Deep (`AI Generated/Lantern/`)
 
 A machine-code cave platformer similar to Pitfall. Explore 8 wide by 29 deep rooms of ledges, ladders, an underground river and a balloon ride. Collect gold and light lanterns while avoiding hazards.
 
@@ -117,6 +117,10 @@ Two COMX-35 BASIC versions:
 - **`OT1990.comx`** recreates the 1990 MECC DOS version 2.0.
 
 **To run:** load the file and type `RUN`.
+
+### Rotor Rescue (`AI Generated/Rotor Rescue/`)
+
+A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM`), executable (`ROTOR.comx`), DOS disk image (`ROTOR_DOS.img`), non-DOS disk image (`ROTOR_NODOS.img`), and `ROTOR RESCUE Guide.pdf`.
 
 ### Space Rocks (`AI Generated/Space Rocks/`)
 
