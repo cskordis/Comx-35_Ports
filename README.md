@@ -21,16 +21,19 @@ An original cave-rescue action game based on H.E.R.O for the COMX-35. The direct
 
 - **To run:** load `CAVE.comx` and call `@4500`.
 - See `CAVE_RESCUE_Guide.pdf` for the player guide.
+<img width="360" height="324" alt="CAVE_game" src="https://github.com/user-attachments/assets/6204f2ab-083e-488f-90f8-7bddd2ccb891" />
 
 ### Crater Run (`AI Generated/Crater Run/`)
 
 A COMX-35 recreation of the arcade-style moon rover game like Moon Buggy. The directory includes assembly source, a `.comx` program, a disk image, and the `CRATER RUN Guide.pdf` player guide.
 
+<img width="360" height="324" alt="CRATER_game" src="https://github.com/user-attachments/assets/07ea1ea4-456f-47e5-8da9-f1bdd1d9b006" />
+
 ### Fortress Raid (`AI Generated/Fortress Raid/`)
 
 An original altitude shooter similar to Zaxxon for the COMX-35. The directory includes assembly source (`FORTRAID.ASM`), executable (`FORTRAID.comx`), disk image (`FORTRAID.img`), and `FORTRESS RAID Guide.pdf`.
-
 - **To run:** load `FORTRAID.comx` and call `@4500`.
+<img width="360" height="324" alt="FORTRAID_game" src="https://github.com/user-attachments/assets/48fdd091-ca9d-4173-ad9e-6e9f81e40844"/>
 
 ### Gambit (`AI Generated/Gambit/`)
 
@@ -38,6 +41,7 @@ An original chess program for the COMX-35. The directory includes assembly sourc
 
 - **To run:** load `GAMBIT.comx` and call `@4500`.
 - See `GAMBIT_Guide.pdf` for the player guide.
+<img width="360" height="324" alt="GAMBIT_game" src="https://github.com/user-attachments/assets/83cbcee4-99f3-4e08-8c78-824ad2f65432" />
 
 ### Gammon (`AI Generated/Gammon/`)
 
@@ -45,6 +49,8 @@ A COMX-35 backgammon game. The directory includes assembly source (`GAMMON.ASM`)
 
 - **To run:** load `GAMMON.comx` and call `@4500`.
 - See `GAMMON_Guide.pdf` for the player guide.
+
+<img width="360" height="324" alt="GAMMON_game" src="https://github.com/user-attachments/assets/d4f94c19-1517-4f54-93c7-dac0ce8a614d" />
 
 ### Grand Circuit (`AI Generated/Grand Circuit/`)
 
@@ -54,6 +60,9 @@ A COMX-35 racing game inspired by Formula 1, with qualifying and Grand Prix mode
 - **To run:** load `CIRCUIT.comx` and call `@4500`.
 - See `GRAND CIRCUIT Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="CIRCUIT_game" src="https://github.com/user-attachments/assets/958a2652-8ea1-4f2b-aa69-eec7f152c9b8" />
+
+
 ### Grave Knight (`AI Generated/Grave Knight/`)
 
 An original knight-and-ghouls action game for the COMX-35, written in 1802 machine code with A18 assembly syntax.
@@ -62,12 +71,17 @@ An original knight-and-ghouls action game for the COMX-35, written in 1802 machi
 - **To run:** load `GRAVE.comx` and call `@4500`.
 - See `GRAVE KNIGHT Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/c5ed3305-dbc7-48bc-b905-667c89c6e88e" />
+
+
 ### Lander (`AI Generated/Lander/`)
 
 A lunar-landing game for the COMX-35. The directory includes assembly source (`LANDER.ASM`), executable (`LANDER.comx`), and `LANDER_Guide.pdf`.
 
 - **To run:** load `LANDER.comx` and follow the instructions in `LANDER_Guide.pdf`.
 - See `LANDER_Guide.pdf` for the player guide.
+
+<img width="360" height="324" alt="LANDER_game" src="https://github.com/user-attachments/assets/d4406131-3c29-419b-bbfa-13e0203cb9f1" />
 
 ### Lantern Deep (`AI Generated/Lantern/`)
 
@@ -78,6 +92,9 @@ A machine-code cave platformer similar to Pitfall. Explore 8 wide by 29 deep roo
 - **To run:** load `LANTERN.comx` and type `RUN`.
 - See `Lantern_Deep_Players_Guide.pdf` for the full guide.
 
+<img width="360" height="324" alt="LANTERN_game" src="https://github.com/user-attachments/assets/80818868-3789-4b7d-9bec-13db5350f837" />
+
+
 ### Lily Leap (`AI Generated/Lily Leap/`)
 
 A colorful arcade Frogger-like game for the COMX-35 in which the player leaps between lily pads, avoiding hazards and gathering collectibles.
@@ -85,6 +102,8 @@ A colorful arcade Frogger-like game for the COMX-35 in which the player leaps be
 - **Files:** assembly source (`LILY LEAP.ASM`), executable (`LILY LEAP.comx`), disk image (`LILY LEAP.img`), and `LILY LEAP Guide.pdf`.
 - **To run:** load `LILY LEAP.comx` and call `@4500`.
 - See `LILY LEAP Guide.pdf` for the player guide.
+
+<img width="360" height="324" alt="LILYLEAP_game" src="https://github.com/user-attachments/assets/c236387c-4bc7-4cfc-9575-013265c0326f"/>
 
 ### COMX-35 Life in Color (`AI Generated/Life/`)
 
@@ -95,19 +114,29 @@ Conway's Game of Life on a 40 × 23 grid, with colors indicating how long each c
 - **Keys:** `1` new random pattern · `2` cycle background color · `0` show/hide generation counter · `3` color on/off · `RESET` back to BASIC.
 - See `Life_User_Guide.pdf` for the full guide.
 
+<img width="360" height="324" alt="LIFE_game" src="https://github.com/user-attachments/assets/629846c4-9e1d-4c3f-a66d-a711edb3777f" />
+
 ### Lunar (`AI Generated/Lunar/`)
 
 A lunar-landing BASIC program for the COMX-35. The directory includes BASIC source (`LUNAR.BAS`), executable (`LUNAR.comx`), and disk image (`LUNAR.img`).
 
 - **To run:** load `LUNAR.comx` and type `RUN`.
 
+<img width="360" height="324" alt="LUNAR_game" src="https://github.com/user-attachments/assets/28ec8b70-de97-4668-a4c7-45a7df3e4ddb" />
+
+
 ### Manic Miner (`AI Generated/Manic Miner/`)
 
 A COMX-35 recreation of **Manic Miner**. The directory contains the executable `MANIC.comx` and `Manic_Miner_COMX_Guide.pdf`.
 
+<img width="360" height="324" alt="MANIC_game" src="https://github.com/user-attachments/assets/04e2db0a-45a0-4268-938f-8ff3eadce32a" />
+
+
 ### Orbital War (`AI Generated/Orbital War/`)
 
 A COMX-35 space strategy game. The directory includes assembly source, executable, disk image, and player guide.
+
+<img width="360" height="324" alt="ORBWAR_game" src="https://github.com/user-attachments/assets/08c01dd0-f7f7-42ea-a350-9bbc793df02d" />
 
 ### The Oregon Trail (`AI Generated/Oregon Trail/`)
 
@@ -118,9 +147,13 @@ Two COMX-35 BASIC versions:
 
 **To run:** load the file and type `RUN`.
 
+<img width="360" height="324" alt="OT1990_game" src="https://github.com/user-attachments/assets/b0405ef9-dbf2-4e30-bd88-084b8ecfe752" />
+
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
 A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM`), executable (`ROTOR.comx`), DOS disk image (`ROTOR_DOS.img`), non-DOS disk image (`ROTOR_NODOS.img`), and `ROTOR RESCUE Guide.pdf`.
+
+<img width="360" height="324" alt="ROTOR_game" src="https://github.com/user-attachments/assets/ff371d06-3b28-46a2-b9fa-92911bd2e457" />
 
 ### Space Rocks (`AI Generated/Space Rocks/`)
 
@@ -129,12 +162,17 @@ An original rock-blasting arcade game for the COMX-35, written in 1802 machine c
 - **To run:** load `SPROCKS.comx` and call `@4500`.
 - See `SPROCKS_Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="SPROCKS_game" src="https://github.com/user-attachments/assets/54e11626-a216-4776-9791-dc591e3baef9" />
+
 ### Star Legion (`AI Generated/Star Legion/`)
 
 A COMX-35 space strategy and exploration program. The directory includes assembly source (`LEGION.ASM`), executable (`LEGION.comx`), disk image (`LEGION.img`), and `STAR LEGION Guide.pdf`.
 
 - **To run:** load `LEGION.comx` and type `RUN`, or use `LEGION.img` in a disk drive.
 - See `STAR LEGION Guide.pdf` for gameplay instructions.
+
+<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/70412867-6bf0-4c8d-8b1b-a2477682cc98" />
+
 
 ### Super Star Trek (`AI Generated/Super Trek/`)
 
@@ -143,19 +181,29 @@ A COMX-35 BASIC version of the 1978 **Super Star Trek**. It includes `SSTREK.com
 - **To run:** load `SSTREK.comx` and type `RUN`, or run it from BASIC after loading.
 - See `SSTREK_Instructions.pdf` for the full command reference.
 
+<img width="360" height="324" alt="SSTREK_game" src="https://github.com/user-attachments/assets/b4b6dc23-538e-4148-9652-4b7010d9d58f" />
+
+
 ### Tail Wind (`AI Generated/Tail Wind/`)
 
 A COMX-35 flight-themed game similar to 1942. The directory includes assembly source (`TAIL WIND.ASM`), executable programs (`TAIL WIND.comx` and `TailWind.comx`), a disk image (`TAIL WIND.img`), and `TAIL WIND Guide.pdf`.
 
 - **To run:** load `TAIL WIND.comx` and follow the instructions in `TAIL WIND Guide.pdf`.
 
+<img width="360" height="324" alt="TAILWIND_game" src="https://github.com/user-attachments/assets/1aae953b-ee68-439a-ae8f-815727e2507e"/>
+
+
 ### The Hobbit (`AI Generated/The Hobbit/`)
 
 A COMX-35 port of **The Hobbit**, including `HOBBIT.comx`, `HOBBIT.img`, and `The_Hobbit_COMX_Guide.pdf`.
 
+<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/9758553c-6d68-4954-8133-11d5fc869c75" />
+
 ### Trek (`AI Generated/Trek/`)
 
 A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`TREK.comx`), disk image (`TREK.img`), and `TREK Guide.pdf`.
+
+<img width="360" height="324" alt="TREK_game" src="https://github.com/user-attachments/assets/53bec730-891b-4c70-9d10-96ce9fb582c8" />
 
 ---
 
