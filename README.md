@@ -151,7 +151,8 @@ A COMX-35 recreation of **Manic Miner**. The directory contains the executable `
 
 A COMX-35 space strategy game. The directory includes assembly source, executable, disk image, and player guide.
 
-<img width="360" height="324" alt="ORBWAR_game" src="https://github.com/user-attachments/assets/08c1f0d7-21b9-47b4-a69f-42d1e1547ff1" />
+<img width="360" height="324" alt="ORBWAR_game" src="https://github.com/user-attachments/assets/b7396361-e7a1-459f-9134-efe4cc85c1b2" />
+
 
 ### The Oregon Trail (`AI Generated/Oregon Trail/`)
 
@@ -186,7 +187,8 @@ A COMX-35 space strategy and exploration program. The directory includes assembl
 - **To run:** load `LEGION.comx` and type `RUN`, or use `LEGION.img` in a disk drive.
 - See `STAR LEGION Guide.pdf` for gameplay instructions.
 
-<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/70412867-6f05-4b12-b6b9-accd847ebc5a" />
+<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/42bd0c40-f92e-45f8-aa0a-ace82149ce3e" />
+
 
 ### Super Star Trek (`AI Generated/Super Trek/`)
 
@@ -195,7 +197,7 @@ A COMX-35 BASIC version of the 1978 **Super Star Trek**. It includes `SSTREK.com
 - **To run:** load `SSTREK.comx` and type `RUN`, or run it from BASIC after loading.
 - See `SSTREK_Instructions.pdf` for the full command reference.
 
-<img width="360" height="324" alt="SSTREK_game" src="https://github.com/user-attachments/assets/b4b6cb3d-53c6-4575-84c2-e8dddf9f29a3" />
+<img width="360" height="324" alt="SSTREK_game" src="https://github.com/user-attachments/assets/275d0efe-6e10-4d90-9fbd-7a3debf9b846" />
 
 
 ### Tail Wind (`AI Generated/Tail Wind/`)
@@ -211,13 +213,15 @@ A COMX-35 flight-themed game similar to 1942. The directory includes assembly so
 
 A COMX-35 port of **The Hobbit**, including `HOBBIT.comx`, `HOBBIT.img`, and `The_Hobbit_COMX_Guide.pdf`.
 
-<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/9758553c-6d68-4954-8133-9e5b7ef3c21c" />
+<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/936ce257-bb2d-4e47-bc6c-7dd3bf8bb2e0" />
+
 
 ### Trek (`AI Generated/Trek/`)
 
 A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`TREK.comx`), disk image (`TREK.img`), and `TREK Guide.pdf`.
 
-<img width="360" height="324" alt="TREK_game" src="https://github.com/user-attachments/assets/53bec730-1bc8-4c5f-9d6a-79aa1c64efc1" />
+<img width="360" height="324" alt="TREK_game" src="https://github.com/user-attachments/assets/0049974e-379e-4197-84d3-8c8e5477eca3" />
+
 
 ---
 
