@@ -88,6 +88,8 @@ A COMX-35 strategy or simulation-style game written in 1802 machine code. The di
 - **To run:** load `TRAIL.comx` and call `@4500`.
 - See `IRON_TRAIL_Guide.pdf` for the player guide.
 
+<img width="720" height="648" alt="TRAIL_game" src="https://github.com/user-attachments/assets/565c3445-023a-42e4-a831-68f03dacb2d7" />
+
 ### Lander (`AI Generated/Lander/`)
 
 A lunar-landing game for the COMX-35. The directory includes assembly source (`LANDER.ASM`), executable (`LANDER.comx`), and `LANDER_Guide.pdf`.
@@ -186,7 +188,6 @@ A COMX-35 space strategy and exploration program. The directory includes assembl
 - See `STAR LEGION Guide.pdf` for gameplay instructions.
 
 <img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/70412867-6f05-4b12-b6b9-accd847ebc5a" />
-
 
 ### Super Star Trek (`AI Generated/Super Trek/`)
 
