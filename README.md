@@ -61,7 +61,7 @@ A lunar-landing game for the COMX-35. The directory includes assembly source (`L
 - **To run:** load `LANDER.comx` and follow the instructions in `LANDER_Guide.pdf`.
 - See `LANDER_Guide.pdf` for the player guide.
 
-### LANTERN DEEP (`AI Generated/Lattern/`)
+### Lantern Deep (`AI Generated/Lattern/`)
 
 A machine-code cave platformer similar to Pitfall. Explore 8 wide by 29 deep rooms of ledges, ladders, an underground river and a balloon ride. Collect gold and light lanterns while avoiding hazards.
 
@@ -78,7 +78,7 @@ A colorful arcade Frogger-like game for the COMX-35 in which the player leaps be
 - **To run:** load `LILY LEAP.comx` and call `@4500`.
 - See `LILY LEAP Guide.pdf` for the player guide.
 
-### COMX-35 Color Life (`AI Generated/Life/`)
+### COMX-35 Life in Color (`AI Generated/Life/`)
 
 Conway's Game of Life on a 40 × 23 grid, with colors indicating how long each cell has remained alive.
 
@@ -131,7 +131,7 @@ A COMX-35 BASIC version of the 1978 **Super Star Trek**. It includes `SSTREK.com
 - **To run:** load `SSTREK.comx` and type `RUN`, or run it from BASIC after loading.
 - See `SSTREK_Instructions.pdf` for the full command reference.
 
-### TAIL WIND (`AI Generated/Tail Wind/`)
+### Tail Wind (`AI Generated/Tail Wind/`)
 
 A COMX-35 flight-themed game similar to 1942. The directory includes assembly source (`TAIL WIND.ASM`), executable programs (`TAIL WIND.comx` and `TailWind.comx`), a disk image (`TAIL WIND.img`), and `TAIL WIND Guide.pdf`.
 
