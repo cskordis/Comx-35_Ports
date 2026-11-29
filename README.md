@@ -171,6 +171,13 @@ A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM
 
 <img width="360" height="324" alt="ROTOR_game" src="https://github.com/user-attachments/assets/ff371d06-3b28-46a2-b9fa-92911bd2e457" />
 
+### SNAKE (`AI Generated/SNAKE/`)
+
+A COMX-35 Snake arcade game written in 1802 machine code. The directory includes assembly source (`SNAKE.ASM`), executable (`SNAKE.comx`), DOS and non-DOS disk images (`SNAKE_DOS.img` and `SNAKE_NODOS.img`), and `SNAKE Guide.pdf`.
+
+- **To run:** load `SNAKE.comx` and call `@4500`.
+- See `SNAKE Guide.pdf` for the player guide.
+
 ### Space Rocks (`AI Generated/Space Rocks/`)
 
 An original rock-blasting arcade game for the COMX-35, written in 1802 machine code using A18 assembly syntax. The directory includes source (`SPROCKS.ASM`), executable (`SPROCKS.comx`), disk image (`SPROCKS.img`), and `SPROCKS_Guide.pdf`.
@@ -187,7 +194,7 @@ A COMX-35 space strategy and exploration program. The directory includes assembl
 - **To run:** load `LEGION.comx` and type `RUN`, or use `LEGION.img` in a disk drive.
 - See `STAR LEGION Guide.pdf` for gameplay instructions.
 
-<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/42bd0c40-f92e-45f8-aa0a-ace82149ce3e" />
+<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/42bd0c40-f92e-45f8-aa0a-ace82119ce3e" />
 
 
 ### Super Star Trek (`AI Generated/Super Trek/`)
@@ -213,7 +220,7 @@ A COMX-35 flight-themed game similar to 1942. The directory includes assembly so
 
 A COMX-35 port of **The Hobbit**, including `HOBBIT.comx`, `HOBBIT.img`, and `The_Hobbit_COMX_Guide.pdf`.
 
-<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/936ce257-bb2d-4e47-bc6c-7dd3bf8bb2e0" />
+<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/936ce257-bb2d-4e47-bc6c-7dd3ebb9b806" />
 
 
 ### Trek (`AI Generated/Trek/`)
