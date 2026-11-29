@@ -54,6 +54,14 @@ A COMX-35 racing game inspired by Formula 1, with qualifying and Grand Prix mode
 - **To run:** load `CIRCUIT.comx` and call `@4500`.
 - See `GRAND CIRCUIT Guide.pdf` for the player guide.
 
+### Grave Knight (`AI Generated/Grave Knight/`)
+
+An original knight-and-ghouls action game for the COMX-35, written in 1802 machine code with A18 assembly syntax.
+
+- **Files:** assembly source (`GRAVE.ASM`), executable (`GRAVE.comx`), DOS disk image (`GRAVE_DOS.img`), non-DOS disk image (`GRAVE_NODOS.img`), and `GRAVE KNIGHT Guide.pdf`.
+- **To run:** load `GRAVE.comx` and call `@4500`.
+- See `GRAVE KNIGHT Guide.pdf` for the player guide.
+
 ### Lander (`AI Generated/Lander/`)
 
 A lunar-landing game for the COMX-35. The directory includes assembly source (`LANDER.ASM`), executable (`LANDER.comx`), and `LANDER_Guide.pdf`.
@@ -157,4 +165,4 @@ A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`T
 
 ## Legal
 
-The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source.
+The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source, while original coding and adaptations are covered in the repository's source files.
