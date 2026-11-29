@@ -54,6 +54,13 @@ A COMX-35 racing game inspired by Formula 1, with qualifying and Grand Prix mode
 - **To run:** load `CIRCUIT.comx` and call `@4500`.
 - See `GRAND CIRCUIT Guide.pdf` for the player guide.
 
+### Lander (`AI Generated/Lander/`)
+
+A lunar-landing game for the COMX-35. The directory includes assembly source (`LANDER.ASM`), executable (`LANDER.comx`), and `LANDER_Guide.pdf`.
+
+- **To run:** load `LANDER.comx` and follow the instructions in `LANDER_Guide.pdf`.
+- See `LANDER_Guide.pdf` for the player guide.
+
 ### LANTERN DEEP (`AI Generated/Lattern/`)
 
 A machine-code cave platformer similar to Pitfall. Explore 8 wide by 29 deep rooms of ledges, ladders, an underground river and a balloon ride. Collect gold and light lanterns while avoiding hazards.
@@ -65,7 +72,7 @@ A machine-code cave platformer similar to Pitfall. Explore 8 wide by 29 deep roo
 
 ### Lily Leap (`AI Generated/Lily Leap/`)
 
-A colorful arcade Frogger like game for the COMX-35 in which the player leaps between lily pads, avoiding hazards and gathering collectibles.
+A colorful arcade Frogger-like game for the COMX-35 in which the player leaps between lily pads, avoiding hazards and gathering collectibles.
 
 - **Files:** assembly source (`LILY LEAP.ASM`), executable (`LILY LEAP.comx`), disk image (`LILY LEAP.img`), and `LILY LEAP Guide.pdf`.
 - **To run:** load `LILY LEAP.comx` and call `@4500`.
@@ -79,6 +86,12 @@ Conway's Game of Life on a 40 × 23 grid, with colors indicating how long each c
 - `PRINT PEEK(@4500)` should return 248 if the program loaded correctly.
 - **Keys:** `1` new random pattern · `2` cycle background color · `0` show/hide generation counter · `3` color on/off · `RESET` back to BASIC.
 - See `Life_User_Guide.pdf` for the full guide.
+
+### Lunar (`AI Generated/Lunar/`)
+
+A lunar-landing BASIC program for the COMX-35. The directory includes BASIC source (`LUNAR.BAS`), executable (`LUNAR.comx`), and disk image (`LUNAR.img`).
+
+- **To run:** load `LUNAR.comx` and type `RUN`.
 
 ### Manic Miner (`AI Generated/Manic Miner/`)
 
