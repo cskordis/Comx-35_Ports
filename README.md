@@ -15,6 +15,13 @@ Everything runs in the [Emma 02](https://www.emma02.hobby-site.com/) emulator, a
 
 ## AI Generated projects
 
+### Brick Blitz (`AI Generated/Brick Blitz/`)
+
+A COMX-35 brick-breaking arcade game written in 1802 machine code. The directory includes assembly source (`BLITZ.ASM`), executable (`BLITZ.comx`), DOS and non-DOS disk images (`BLITZ_DOS.img` and `BLITZ_NODOS.img`), and `BRICK_BLITZ_Guide.pdf`.
+
+- **To run:** load `BLITZ.comx` and call `@4500`.
+- See `BRICK_BLITZ_Guide.pdf` for the player guide.
+
 ### Cave Rescue (`AI Generated/Cave Rescue/`)
 
 An original cave-rescue action game based on H.E.R.O for the COMX-35. The directory includes assembly source (`CAVE.ASM`), executable (`CAVE.comx`), disk image (`CAVE.img`), and `CAVE_RESCUE_Guide.pdf`.
@@ -73,6 +80,13 @@ An original knight-and-ghouls action game for the COMX-35, written in 1802 machi
 
 <img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/c5ed3305-dbc7-48bc-b905-667c89c6e88e" />
 
+
+### Iron Trail (`AI Generated/Iron Trail/`)
+
+A COMX-35 strategy or simulation-style game written in 1802 machine code. The directory includes assembly source (`TRAIL.ASM`), executable (`TRAIL.comx`), DOS and non-DOS disk images (`TRAIL_DOS.img` and `TRAIL_NODOS.img`), and `IRON_TRAIL_Guide.pdf`.
+
+- **To run:** load `TRAIL.comx` and call `@4500`.
+- See `IRON_TRAIL_Guide.pdf` for the player guide.
 
 ### Lander (`AI Generated/Lander/`)
 
@@ -136,7 +150,7 @@ A COMX-35 recreation of **Manic Miner**. The directory contains the executable `
 
 A COMX-35 space strategy game. The directory includes assembly source, executable, disk image, and player guide.
 
-<img width="360" height="324" alt="ORBWAR_game" src="https://github.com/user-attachments/assets/08c01dd0-f7f7-42ea-a350-9bbc793df02d" />
+<img width="360" height="324" alt="ORBWAR_game" src="https://github.com/user-attachments/assets/08c1f0d7-21b9-47b4-a69f-42d1e1547ff1" />
 
 ### The Oregon Trail (`AI Generated/Oregon Trail/`)
 
@@ -151,7 +165,7 @@ Two COMX-35 BASIC versions:
 
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
-A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM`), executable (`ROTOR.comx`), DOS disk image (`ROTOR_DOS.img`), non-DOS disk image (`ROTOR_NODOS.img`), and `ROTOR RESCUE Guide.pdf`.
+A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM`), executable (`ROTOR.comx`), DOS disk image (`ROTOR_DOS.img`), non-DOS disk image (`ROTOR_NODOS.img`), and `ROTOR Rescue_Guide.pdf`.
 
 <img width="360" height="324" alt="ROTOR_game" src="https://github.com/user-attachments/assets/ff371d06-3b28-46a2-b9fa-92911bd2e457" />
 
@@ -171,7 +185,7 @@ A COMX-35 space strategy and exploration program. The directory includes assembl
 - **To run:** load `LEGION.comx` and type `RUN`, or use `LEGION.img` in a disk drive.
 - See `STAR LEGION Guide.pdf` for gameplay instructions.
 
-<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/70412867-6bf0-4c8d-8b1b-a2477682cc98" />
+<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/70412867-6f05-4b12-b6b9-accd847ebc5a" />
 
 
 ### Super Star Trek (`AI Generated/Super Trek/`)
@@ -181,7 +195,7 @@ A COMX-35 BASIC version of the 1978 **Super Star Trek**. It includes `SSTREK.com
 - **To run:** load `SSTREK.comx` and type `RUN`, or run it from BASIC after loading.
 - See `SSTREK_Instructions.pdf` for the full command reference.
 
-<img width="360" height="324" alt="SSTREK_game" src="https://github.com/user-attachments/assets/b4b6dc23-538e-4148-9652-4b7010d9d58f" />
+<img width="360" height="324" alt="SSTREK_game" src="https://github.com/user-attachments/assets/b4b6cb3d-53c6-4575-84c2-e8dddf9f29a3" />
 
 
 ### Tail Wind (`AI Generated/Tail Wind/`)
@@ -197,13 +211,13 @@ A COMX-35 flight-themed game similar to 1942. The directory includes assembly so
 
 A COMX-35 port of **The Hobbit**, including `HOBBIT.comx`, `HOBBIT.img`, and `The_Hobbit_COMX_Guide.pdf`.
 
-<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/9758553c-6d68-4954-8133-11d5fc869c75" />
+<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/9758553c-6d68-4954-8133-9e5b7ef3c21c" />
 
 ### Trek (`AI Generated/Trek/`)
 
 A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`TREK.comx`), disk image (`TREK.img`), and `TREK Guide.pdf`.
 
-<img width="360" height="324" alt="TREK_game" src="https://github.com/user-attachments/assets/53bec730-891b-4c70-9d10-96ce9fb582c8" />
+<img width="360" height="324" alt="TREK_game" src="https://github.com/user-attachments/assets/53bec730-1bc8-4c5f-9d6a-79aa1c64efc1" />
 
 ---
 
@@ -217,4 +231,4 @@ A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`T
 
 ## Legal
 
-The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source, while original coding and adaptations are covered in the repository's source files.
+The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source by David Ahl, with rights potentially held in derivative implementations.
