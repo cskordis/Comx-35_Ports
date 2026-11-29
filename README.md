@@ -88,7 +88,7 @@ A COMX-35 strategy or simulation-style game written in 1802 machine code. The di
 - **To run:** load `TRAIL.comx` and call `@4500`.
 - See `IRON_TRAIL_Guide.pdf` for the player guide.
 
-<img width="720" height="648" alt="TRAIL_game" src="https://github.com/user-attachments/assets/565c3445-023a-42e4-a831-68f03dacb2d7" />
+<img width="360" height="324" alt="TRAIL_game" src="https://github.com/user-attachments/assets/565c3445-023a-42e4-a831-68f03dacb2d7" />
 
 ### Lander (`AI Generated/Lander/`)
 
@@ -109,7 +109,6 @@ A machine-code cave platformer similar to Pitfall. Explore 8 wide by 29 deep roo
 - See `Lantern_Deep_Players_Guide.pdf` for the full guide.
 
 <img width="360" height="324" alt="LANTERN_game" src="https://github.com/user-attachments/assets/80818868-3789-4b7d-9bec-13db5350f837" />
-
 
 ### Lily Leap (`AI Generated/Lily Leap/`)
 
