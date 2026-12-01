@@ -57,7 +57,7 @@ A COMX-35 backgammon game. The directory includes assembly source (`GAMMON.ASM`)
 - **To run:** load `GAMMON.comx` and call `@4500`.
 - See `GAMMON_Guide.pdf` for the player guide.
 
-<img width="360" height="324" alt="GAMMON_game" src="https://github.com/user-attachments/assets/d4f94c19-1517-4f54-93c7-dac0ce8a614d" />
+<img width="360" height="324" alt="GAMMON_game" src="https://github.com/user-attachments/assets/d4f94c19-1517-4f54-93c7-dac0beecfe0f" />
 
 ### Grand Circuit (`AI Generated/Grand Circuit/`)
 
@@ -78,7 +78,7 @@ An original knight-and-ghouls action game for the COMX-35, written in 1802 machi
 - **To run:** load `GRAVE.comx` and call `@4500`.
 - See `GRAVE KNIGHT Guide.pdf` for the player guide.
 
-<img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/c5ed3305-dbc7-48bc-b905-667c89c6e88e" />
+<img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/c5ed3305-dbc7-48cb-b905-667c89c6e88e" />
 
 
 ### Iron Trail (`AI Generated/Iron Trail/`)
@@ -118,7 +118,7 @@ A colorful arcade Frogger-like game for the COMX-35 in which the player leaps be
 - **To run:** load `LILY LEAP.comx` and call `@4500`.
 - See `LILY LEAP Guide.pdf` for the player guide.
 
-<img width="360" height="324" alt="LILYLEAP_game" src="https://github.com/user-attachments/assets/c236387c-4bc7-4cfc-9575-013265c0326f"/>
+<img width="360" height="324" alt="LILYLEAP_game" src="https://github.com/user-attachments/assets/c236387c-4bc7-4cfc-9575-013265c0326f" />
 
 ### COMX-35 Life in Color (`AI Generated/Life/`)
 
@@ -129,7 +129,7 @@ Conway's Game of Life on a 40 × 23 grid, with colors indicating how long each c
 - **Keys:** `1` new random pattern · `2` cycle background color · `0` show/hide generation counter · `3` color on/off · `RESET` back to BASIC.
 - See `Life_User_Guide.pdf` for the full guide.
 
-<img width="360" height="324" alt="LIFE_game" src="https://github.com/user-attachments/assets/629846c4-9e1d-4c3f-a66d-a711edb3777f" />
+<img width="360" height="324" alt="LIFE_game" src="https://github.com/user-attachments/assets/629846c4-9e1d-4c3f-a81b-3c3a61bc1fa5" />
 
 ### Lunar (`AI Generated/Lunar/`)
 
@@ -167,9 +167,16 @@ Two COMX-35 BASIC versions:
 
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
-A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM`), executable (`ROTOR.comx`), DOS disk image (`ROTOR_DOS.img`), non-DOS disk image (`ROTOR_NODOS.img`), and `ROTOR Rescue_Guide.pdf`.
+A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM`), executable (`ROTOR.comx`), DOS disk image (`ROTOR_DOS.img`), non-DOS disk image (`ROTOR_NODOS.img`), and `ROTOR Rescue Guide.pdf`.
 
 <img width="360" height="324" alt="ROTOR_game" src="https://github.com/user-attachments/assets/ff371d06-3b28-46a2-b9fa-92911bd2e457" />
+
+### ScrambleX (`AI Generated/ScrambleX/`)
+
+An original scrolling soldier action game for the COMX-35, written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`SCRAMBLEX.ASM`), executable (`SCRAMBLEX.comx`), DOS and non-DOS disk images (`SCRAMBLEX_DOS.img` and `SCRAMBLEX_NODOS.img`), and `SCRAMBLEX Guide.pdf`.
+
+- **To run:** load `SCRAMBLEX.comx` and call `@4500`.
+- See `SCRAMBLEX Guide.pdf` for the player guide.
 
 ### SNAKE (`AI Generated/SNAKE/`)
 
@@ -215,7 +222,7 @@ A COMX-35 flight-themed game similar to 1942. The directory includes assembly so
 
 - **To run:** load `TAIL WIND.comx` and follow the instructions in `TAIL WIND Guide.pdf`.
 
-<img width="360" height="324" alt="TAILWIND_game" src="https://github.com/user-attachments/assets/1aae953b-ee68-439a-ae8f-815727e2507e"/>
+<img width="360" height="324" alt="TAILWIND_game" src="https://github.com/user-attachments/assets/1aae953b-ee68-439a-ae8f-815727e2507e" />
 
 
 ### The Hobbit (`AI Generated/The Hobbit/`)
@@ -244,4 +251,4 @@ A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`T
 
 ## Legal
 
-The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source by David Ahl, with rights potentially held in derivative implementations.
+The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source and is included as a freely distributable recreation.
