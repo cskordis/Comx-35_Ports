@@ -178,7 +178,10 @@ An original scrolling soldier action game for the COMX-35, written in 1802 machi
 - **To run:** load `SCRAMBLEX.comx` and call `@4500`.
 - See `SCRAMBLEX Guide.pdf` for the player guide.
 
-### SNAKE (`AI Generated/SNAKE/`)
+<img width="360" height="324" alt="SCRAMBLEX_game" src="https://github.com/user-attachments/assets/f1346b9b-fa44-4aa2-9066-8599024e888c"/>
+
+
+### Snake (`AI Generated/SNAKE/`)
 
 A COMX-35 Snake arcade game written in 1802 machine code. The directory includes assembly source (`SNAKE.ASM`), executable (`SNAKE.comx`), DOS and non-DOS disk images (`SNAKE_DOS.img` and `SNAKE_NODOS.img`), and `SNAKE Guide.pdf`.
 
