@@ -60,6 +60,14 @@ A COMX-35 backgammon game. The directory includes assembly source (`GAMMON.ASM`)
 <img width="360" height="324" alt="GAMMON_game" src="https://github.com/user-attachments/assets/35831df9-d7c5-4deb-a927-e502e9a3ffe8" />
 
 
+### Glide Slope (`AI Generated/Glide Slope/`)
+
+A COMX-35 orbiter landing simulator. The directory includes BASIC source (`GLIDE.BAS`), assembly source (`GLIDE.ASM`), executable (`GLIDE.comx`), and `GLIDE_SLOPE_Manual.pdf`.
+
+- **To run:** load `GLIDE.comx` and call `@4500` from BASIC.
+- See `GLIDE_SLOPE_Manual.pdf` for the player manual.
+
+
 ### Grand Circuit (`AI Generated/Grand Circuit/`)
 
 A COMX-35 racing game inspired by Formula 1, with qualifying and Grand Prix modes, a 2-player mode, live timing, track selection, pit stops, and 7 weather types.
