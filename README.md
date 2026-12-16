@@ -59,6 +59,15 @@ A COMX-35 backgammon game. The directory includes assembly source (`GAMMON.ASM`)
 
 <img width="360" height="324" alt="GAMMON_game" src="https://github.com/user-attachments/assets/35831df9-d7c5-4deb-a927-e502e9a3ffe8" />
 
+### Glide Slope (`AI Generated/Glide Slope/`)
+
+A COMX-35 Orbiter landing simulator. The directory includes assembly source (`GLIDE.ASM`), BASIC source (`GLIDE.BAS`), executable (`GLIDE.comx`), and `GLIDE_SLOPE_Manual.pdf`.
+
+- **To run:** load `GLIDE.comx` and call `@4500`.
+- See `GLIDE_SLOPE_Manual.pdf` for the player manual.
+- 
+<img width="360" height="324" alt="GLIDE_game" src="https://github.com/user-attachments/assets/6d5582cc-630a-40c9-b05e-899327796bbe" />
+
 
 ### Grand Circuit (`AI Generated/Grand Circuit/`)
 
