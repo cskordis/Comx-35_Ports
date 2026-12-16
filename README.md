@@ -57,7 +57,8 @@ A COMX-35 backgammon game. The directory includes assembly source (`GAMMON.ASM`)
 - **To run:** load `GAMMON.comx` and call `@4500`.
 - See `GAMMON_Guide.pdf` for the player guide.
 
-<img width="360" height="324" alt="GAMMON_game" src="https://github.com/user-attachments/assets/d4f94c19-1517-4f54-93c7-dac0beecfe0f" />
+<img width="360" height="324" alt="GAMMON_game" src="https://github.com/user-attachments/assets/35831df9-d7c5-4deb-a927-e502e9a3ffe8" />
+
 
 ### Grand Circuit (`AI Generated/Grand Circuit/`)
 
@@ -78,7 +79,8 @@ An original knight-and-ghouls action game for the COMX-35, written in 1802 machi
 - **To run:** load `GRAVE.comx` and call `@4500`.
 - See `GRAVE KNIGHT Guide.pdf` for the player guide.
 
-<img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/c5ed3305-dbc7-48cb-b905-667c89c6e88e" />
+<img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/bbbd816e-56f9-4dbd-b915-f94c3be1ff61" />
+
 
 
 ### Iron Trail (`AI Generated/Iron Trail/`)
@@ -129,7 +131,8 @@ Conway's Game of Life on a 40 × 23 grid, with colors indicating how long each c
 - **Keys:** `1` new random pattern · `2` cycle background color · `0` show/hide generation counter · `3` color on/off · `RESET` back to BASIC.
 - See `Life_User_Guide.pdf` for the full guide.
 
-<img width="360" height="324" alt="LIFE_game" src="https://github.com/user-attachments/assets/629846c4-9e1d-4c3f-a81b-3c3a61bc1fa5" />
+<img width="360" height="324" alt="LIFE_game" src="https://github.com/user-attachments/assets/e6f2f858-7009-4229-9755-7b6aa922d396" />
+
 
 ### Lunar (`AI Generated/Lunar/`)
 
@@ -137,7 +140,8 @@ A lunar-landing BASIC program for the COMX-35. The directory includes BASIC sour
 
 - **To run:** load `LUNAR.comx` and type `RUN`.
 
-<img width="360" height="324" alt="LUNAR_game" src="https://github.com/user-attachments/assets/28ec8b70-de97-4668-a4c7-45a7df3e4ddb" />
+<img width="360" height="324" alt="LUNAR_game" src="https://github.com/user-attachments/assets/dbeb51e0-1908-4642-ad44-883eb4b2463e" />
+
 
 
 ### Manic Miner (`AI Generated/Manic Miner/`)
@@ -163,7 +167,8 @@ Two COMX-35 BASIC versions:
 
 **To run:** load the file and type `RUN`.
 
-<img width="360" height="324" alt="OT1990_game" src="https://github.com/user-attachments/assets/b0405ef9-dbf2-4e30-bd88-084b8ecfe752" />
+<img width="360" height="324" alt="OT1978_game" src="https://github.com/user-attachments/assets/274bf015-250e-438f-bed2-95735a0b5643" />
+
 
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
@@ -205,9 +210,7 @@ A COMX-35 space strategy and exploration program. The directory includes assembl
 
 - **To run:** load `LEGION.comx` and type `RUN`, or use `LEGION.img` in a disk drive.
 - See `STAR LEGION Guide.pdf` for gameplay instructions.
-
-<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/42bd0c40-f92e-45f8-aa0a-ace82119ce3e" />
-
+<img width="360" height="324" alt="LEGION_game" src="https://github.com/user-attachments/assets/c99a00eb-daf2-4eaa-8271-7afd21e1bad2" />
 
 ### Super Star Trek (`AI Generated/Super Trek/`)
 
@@ -216,7 +219,7 @@ A COMX-35 BASIC version of the 1978 **Super Star Trek**. It includes `SSTREK.com
 - **To run:** load `SSTREK.comx` and type `RUN`, or run it from BASIC after loading.
 - See `SSTREK_Instructions.pdf` for the full command reference.
 
-<img width="360" height="324" alt="SSTREK_game" src="https://github.com/user-attachments/assets/275d0efe-6e10-4d90-9fbd-7a3debf9b846" />
+<img width="360" height="324" alt="SSTREK_game" src="https://github.com/user-attachments/assets/f0b91270-c597-4220-a654-ca82f33f613a" />
 
 
 ### Tail Wind (`AI Generated/Tail Wind/`)
@@ -232,7 +235,8 @@ A COMX-35 flight-themed game similar to 1942. The directory includes assembly so
 
 A COMX-35 port of **The Hobbit**, including `HOBBIT.comx`, `HOBBIT.img`, and `The_Hobbit_COMX_Guide.pdf`.
 
-<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/936ce257-bb2d-4e47-bc6c-7dd3ebb9b806" />
+<img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/1cecab29-9f2f-453d-bc2b-e27e2e223702" />
+
 
 
 ### Trek (`AI Generated/Trek/`)
