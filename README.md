@@ -36,6 +36,13 @@ A COMX-35 recreation of the arcade-style moon rover game like Moon Buggy. The di
 
 <img width="360" height="324" alt="CRATER_game" src="https://github.com/user-attachments/assets/07ea1ea4-456f-47e5-8da9-f1bdd1d9b006" />
 
+### Eleven (`AI Generated/Eleven/`)
+
+An original sliding-tile puzzle for the COMX-35, written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`ELEVEN.ASM`), executable (`ELEVEN.comx`), and `ELEVEN_Guide.pdf`.
+
+- **To run:** load `ELEVEN.comx` and call `@4500`.
+- See `ELEVEN_Guide.pdf` for the player guide.
+
 ### Fortress Raid (`AI Generated/Fortress Raid/`)
 
 An original altitude shooter similar to Zaxxon for the COMX-35. The directory includes assembly source (`FORTRAID.ASM`), executable (`FORTRAID.comx`), disk image (`FORTRAID.img`), and `FORTRESS RAID Guide.pdf`.
