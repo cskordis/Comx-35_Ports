@@ -171,6 +171,15 @@ A COMX-35 recreation of **Manic Miner**. The directory contains the executable `
 <img width="360" height="324" alt="MANIC_game" src="https://github.com/user-attachments/assets/04e2db0a-45a0-4268-938f-8ff3eadce32a" />
 
 
+### Mine Field (`AI Generated/Mine Field/`)
+
+An original mine-clearing game for the COMX-35, written in 1802 machine code with A18 assembly syntax.
+
+- **Files:** assembly source (`MINEFIELD.ASM`), executable (`MINEFIELD.comx`), and `MINEFIELD_Guide.pdf`.
+- **To run:** load `MINEFIELD.comx`, then type `CALL(@4500)`.
+- See `MINEFIELD_Guide.pdf` for the player guide.
+
+
 ### Orbital War (`AI Generated/Orbital War/`)
 
 A COMX-35 space strategy game. The directory includes assembly source, executable, disk image, and player guide.
