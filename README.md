@@ -22,6 +22,8 @@ A COMX-35 brick-breaking arcade game written in 1802 machine code. The directory
 - **To run:** load `BLITZ.comx` and call `@4500`.
 - See `BRICK_BLITZ_Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="BLITZ_game" src="https://github.com/user-attachments/assets/509e1307-132e-452e-a895-2d92411caf08" />
+
 ### Cave Rescue (`AI Generated/Cave Rescue/`)
 
 An original cave-rescue action game based on H.E.R.O for the COMX-35. The directory includes assembly source (`CAVE.ASM`), executable (`CAVE.comx`), disk image (`CAVE.img`), and `CAVE_RESCUE_Guide.pdf`.
@@ -42,6 +44,9 @@ An original sliding-tile puzzle for the COMX-35, written in 1802 machine code wi
 
 - **To run:** load `ELEVEN.comx` and call `@4500`.
 - See `ELEVEN_Guide.pdf` for the player guide.
+
+<img width="360" height="324" alt="ELEVEN_game" src="https://github.com/user-attachments/assets/b44820fc-049f-4217-a497-96a7f8546bd9" />
+
 
 ### Fortress Raid (`AI Generated/Fortress Raid/`)
 
@@ -96,7 +101,6 @@ An original knight-and-ghouls action game for the COMX-35, written in 1802 machi
 - See `GRAVE KNIGHT Guide.pdf` for the player guide.
 
 <img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/bbbd816e-56f9-4dbd-b915-f94c3be1ff61" />
-
 
 
 ### Iron Trail (`AI Generated/Iron Trail/`)
