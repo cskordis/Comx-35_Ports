@@ -163,7 +163,6 @@ A lunar-landing BASIC program for the COMX-35. The directory includes BASIC sour
 <img width="360" height="324" alt="LUNAR_game" src="https://github.com/user-attachments/assets/dbeb51e0-1908-4642-ad44-883eb4b2463e" />
 
 
-
 ### Manic Miner (`AI Generated/Manic Miner/`)
 
 A COMX-35 recreation of **Manic Miner**. The directory contains the executable `MANIC.comx` and `Manic_Miner_COMX_Guide.pdf`.
@@ -178,6 +177,8 @@ An original mine-clearing game for the COMX-35, written in 1802 machine code wit
 - **Files:** assembly source (`MINEFIELD.ASM`), executable (`MINEFIELD.comx`), and `MINEFIELD_Guide.pdf`.
 - **To run:** load `MINEFIELD.comx`, then type `CALL(@4500)`.
 - See `MINEFIELD_Guide.pdf` for the player guide.
+  
+<img width="360" height="324" alt="MINEFIELD_game" src="https://github.com/user-attachments/assets/486b7060-f0aa-4890-adea-fac536c7b643" />
 
 
 ### Orbital War (`AI Generated/Orbital War/`)
