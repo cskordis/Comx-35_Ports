@@ -2409,6 +2409,8 @@ TITLE   LDI     HIGH STACK
         SEP     R4
         WORD    SHOWSK
         SEP     R4
+        WORD    SHOWSND
+        SEP     R4
         WORD    VIDON
         LDI     HIGH (DIRECT)
         PHI     RA
@@ -2482,7 +2484,77 @@ TT4
 TT5
         SEP     R4
         WORD    TOGSND
+        SEP     R4
+        WORD    SHOWSND
         LBR     TT1
+SHOWSND
+        LDI     HIGH (MUTE)
+        PHI     RA
+        LDI     LOW (MUTE)
+        PLO     RA
+        LDN     RA
+        LBNZ    SS1
+        LDI     HIGH (TX16)
+        PHI     RB
+        LDI     LOW (TX16)
+        PLO     RB
+        LDI     HIGH (3345)
+        PHI     RE
+        LDI     LOW (3345)
+        PLO     RE
+        LDI     128
+        PLO     R8
+        SEP     R4
+        WORD    PRQ
+        SEP     R5
+SS1
+        LDI     HIGH (TX17)
+        PHI     RB
+        LDI     LOW (TX17)
+        PLO     RB
+        LDI     HIGH (3345)
+        PHI     RE
+        LDI     LOW (3345)
+        PLO     RE
+        LDI     128
+        PLO     R8
+        SEP     R4
+        WORD    PRQ
+        SEP     R5
+GSND
+        SEP     R4
+        WORD    TOGSND
+        LDI     HIGH (MUTE)
+        PHI     RA
+        LDI     LOW (MUTE)
+        PLO     RA
+        LDN     RA
+        LBNZ    GS1
+        SEP     R4
+        WORD    MCLR
+        LDI     HIGH (TX18)
+        PHI     RB
+        LDI     LOW (TX18)
+        PLO     RB
+        SEP     R4
+        WORD    MADD
+        LDI     22
+        SEP     R4
+        WORD    MSHOW
+        SEP     R5
+GS1
+        SEP     R4
+        WORD    MCLR
+        LDI     HIGH (TX19)
+        PHI     RB
+        LDI     LOW (TX19)
+        PLO     RB
+        SEP     R4
+        WORD    MADD
+        LDI     22
+        SEP     R4
+        WORD    MSHOW
+        SEP     R5
 SHOWSK
         LDI     HIGH (SKILL)
         PHI     RA
@@ -2490,9 +2562,9 @@ SHOWSK
         PLO     RA
         LDN     RA
         LBZ     SK1
-        LDI     HIGH (TX16)
+        LDI     HIGH (TX20)
         PHI     RB
-        LDI     LOW (TX16)
+        LDI     LOW (TX20)
         PLO     RB
         LDI     HIGH (3089)
         PHI     RE
@@ -2504,9 +2576,9 @@ SHOWSK
         WORD    PRQ
         SEP     R5
 SK1
-        LDI     HIGH (TX17)
+        LDI     HIGH (TX21)
         PHI     RB
-        LDI     LOW (TX17)
+        LDI     LOW (TX21)
         PLO     RB
         LDI     HIGH (3089)
         PHI     RE
@@ -2594,9 +2666,9 @@ NEWGAME
         WORD    AUTOPL
         SEP     R4
         WORD    BOARD
-        LDI     HIGH (TX18)
+        LDI     HIGH (TX22)
         PHI     RB
-        LDI     LOW (TX18)
+        LDI     LOW (TX22)
         PLO     RB
         LDI     HIGH (5888)
         PHI     RE
@@ -2675,9 +2747,9 @@ PH1
         STR     RA
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX19)
+        LDI     HIGH (TX23)
         PHI     RB
-        LDI     LOW (TX19)
+        LDI     LOW (TX23)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -2746,7 +2818,7 @@ PH2
         LBR     PH2
 PHM
         SEP     R4
-        WORD    TOGSND
+        WORD    GSND
         LBR     PH2
 PHU
         SEP     R4
@@ -3135,9 +3207,9 @@ GF1
         STR     RA
         SEP     R5
 BATTLE
-        LDI     HIGH (TX20)
+        LDI     HIGH (TX24)
         PHI     RB
-        LDI     LOW (TX20)
+        LDI     LOW (TX24)
         PLO     RB
         LDI     HIGH (5888)
         PHI     RE
@@ -3193,9 +3265,9 @@ PT1
         LBZ     PT1A
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX21)
+        LDI     HIGH (TX25)
         PHI     RB
-        LDI     LOW (TX21)
+        LDI     LOW (TX25)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3214,9 +3286,9 @@ PT1
 PT1A
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX22)
+        LDI     HIGH (TX26)
         PHI     RB
-        LDI     LOW (TX22)
+        LDI     LOW (TX26)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3297,7 +3369,7 @@ PT3
         LBR     PT2
 PTM
         SEP     R4
-        WORD    TOGSND
+        WORD    GSND
         LBR     PT2
 PTU
         LDI     HIGH (BLON)
@@ -3455,9 +3527,9 @@ PTS
         LBZ     PTS1
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX23)
+        LDI     HIGH (TX27)
         PHI     RB
-        LDI     LOW (TX23)
+        LDI     LOW (TX27)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3499,9 +3571,9 @@ PTS1
         LBZ     PTSUNK
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX24)
+        LDI     HIGH (TX28)
         PHI     RB
-        LDI     LOW (TX24)
+        LDI     LOW (TX28)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3512,9 +3584,9 @@ PTS1
 PTMISS
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX25)
+        LDI     HIGH (TX29)
         PHI     RB
-        LDI     LOW (TX25)
+        LDI     LOW (TX29)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3525,9 +3597,9 @@ PTMISS
 PTSUNK
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX26)
+        LDI     HIGH (TX30)
         PHI     RB
-        LDI     LOW (TX26)
+        LDI     LOW (TX30)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3550,9 +3622,9 @@ PTSUNK
         PLO     RB
         SEP     R4
         WORD    MADD
-        LDI     HIGH (TX27)
+        LDI     HIGH (TX31)
         PHI     RB
-        LDI     LOW (TX27)
+        LDI     LOW (TX31)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3604,9 +3676,9 @@ CTURN
 CT0
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX28)
+        LDI     HIGH (TX32)
         PHI     RB
-        LDI     LOW (TX28)
+        LDI     LOW (TX32)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3660,9 +3732,9 @@ CT1     LDI     30
         LBZ     CTSUNK
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX29)
+        LDI     HIGH (TX33)
         PHI     RB
-        LDI     LOW (TX29)
+        LDI     LOW (TX33)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3683,17 +3755,17 @@ CT1     LDI     30
         SEP     R4
         WORD    TWODIG
         GHI     R8
-        LBZ     MC30
+        LBZ     MC34
         ADI     0B0H
         SEP     R4
         WORD    MCH
-MC30    GLO     R8
+MC34    GLO     R8
         ADI     0B0H
         SEP     R4
         WORD    MCH
-        LDI     HIGH (TX31)
+        LDI     HIGH (TX35)
         PHI     RB
-        LDI     LOW (TX31)
+        LDI     LOW (TX35)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3704,9 +3776,9 @@ MC30    GLO     R8
 CTMISS
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX32)
+        LDI     HIGH (TX36)
         PHI     RB
-        LDI     LOW (TX32)
+        LDI     LOW (TX36)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3727,17 +3799,17 @@ CTMISS
         SEP     R4
         WORD    TWODIG
         GHI     R8
-        LBZ     MC33
+        LBZ     MC37
         ADI     0B0H
         SEP     R4
         WORD    MCH
-MC33    GLO     R8
+MC37    GLO     R8
         ADI     0B0H
         SEP     R4
         WORD    MCH
-        LDI     HIGH (TX34)
+        LDI     HIGH (TX38)
         PHI     RB
-        LDI     LOW (TX34)
+        LDI     LOW (TX38)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3748,9 +3820,9 @@ MC33    GLO     R8
 CTSUNK
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX35)
+        LDI     HIGH (TX39)
         PHI     RB
-        LDI     LOW (TX35)
+        LDI     LOW (TX39)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -3773,9 +3845,9 @@ CTSUNK
         PLO     RB
         SEP     R4
         WORD    MADD
-        LDI     HIGH (TX36)
+        LDI     HIGH (TX40)
         PHI     RB
-        LDI     LOW (TX36)
+        LDI     LOW (TX40)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4510,9 +4582,9 @@ WIN
         WORD    WAITF
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX37)
+        LDI     HIGH (TX41)
         PHI     RB
-        LDI     LOW (TX37)
+        LDI     LOW (TX41)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4521,9 +4593,9 @@ WIN
         WORD    MSHOW
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX38)
+        LDI     HIGH (TX42)
         PHI     RB
-        LDI     LOW (TX38)
+        LDI     LOW (TX42)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4534,9 +4606,9 @@ WIN
         LDN     RA
         SEP     R4
         WORD    MNUM
-        LDI     HIGH (TX39)
+        LDI     HIGH (TX43)
         PHI     RB
-        LDI     LOW (TX39)
+        LDI     LOW (TX43)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4547,9 +4619,9 @@ WIN
         LDN     RA
         SEP     R4
         WORD    MNUM
-        LDI     HIGH (TX40)
+        LDI     HIGH (TX44)
         PHI     RB
-        LDI     LOW (TX40)
+        LDI     LOW (TX44)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4680,9 +4752,9 @@ LOSE
         WORD    WAITF
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX41)
+        LDI     HIGH (TX45)
         PHI     RB
-        LDI     LOW (TX41)
+        LDI     LOW (TX45)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4691,9 +4763,9 @@ LOSE
         WORD    MSHOW
         SEP     R4
         WORD    MCLR
-        LDI     HIGH (TX42)
+        LDI     HIGH (TX46)
         PHI     RB
-        LDI     LOW (TX42)
+        LDI     LOW (TX46)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4704,9 +4776,9 @@ LOSE
         LDN     RA
         SEP     R4
         WORD    MNUM
-        LDI     HIGH (TX43)
+        LDI     HIGH (TX47)
         PHI     RB
-        LDI     LOW (TX43)
+        LDI     LOW (TX47)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -4717,9 +4789,9 @@ LOSE
         LDN     RA
         SEP     R4
         WORD    MNUM
-        LDI     HIGH (TX44)
+        LDI     HIGH (TX48)
         PHI     RB
-        LDI     LOW (TX44)
+        LDI     LOW (TX48)
         PLO     RB
         SEP     R4
         WORD    MADD
@@ -5058,7 +5130,7 @@ TX8      TEXT    "2   SALVO     ONE SHOT PER SHIP LEFT"
         BYTE    0
 TX9      TEXT    "S   SKILL"
         BYTE    0
-TX10     TEXT    "M   SOUND ON / OFF"
+TX10     TEXT    "M   SOUND"
         BYTE    0
 TX11     TEXT    "ESC BACK TO BASIC"
         BYTE    0
@@ -5070,59 +5142,67 @@ TX14     TEXT    "PRESS 1 OR 2 TO START"
         BYTE    0
 TX15     TEXT    "SINK THEIR FLEET BEFORE THEY SINK YOURS"
         BYTE    0
-TX16     TEXT    "HARD"
+TX16     TEXT    "ON "
         BYTE    0
-TX17     TEXT    "EASY"
+TX17     TEXT    "OFF"
         BYTE    0
-TX18     TEXT    "ARROWS MOVE  R TURN  SPACE PLACE  A AUTO"
+TX18     TEXT    "SOUND ON"
         BYTE    0
-TX19     TEXT    "PLACE YOUR "
+TX19     TEXT    "SOUND OFF"
         BYTE    0
-TX20     TEXT    "ARROWS AIM  SPACE FIRE  M SOUND ESC QUIT"
+TX20     TEXT    "HARD"
         BYTE    0
-TX21     TEXT    "YOUR TURN - SHOTS LEFT "
+TX21     TEXT    "EASY"
         BYTE    0
-TX22     TEXT    "YOUR TURN - TAKE AIM AND FIRE"
+TX22     TEXT    "ARROWS MOVE  R TURN  SPACE PLACE  A AUTO"
         BYTE    0
-TX23     TEXT    "YOU HAVE ALREADY FIRED THERE"
+TX23     TEXT    "PLACE YOUR "
         BYTE    0
-TX24     TEXT    "A HIT!"
+TX24     TEXT    "ARROWS AIM  SPACE FIRE  M SOUND ESC QUIT"
         BYTE    0
-TX25     TEXT    "MISS."
+TX25     TEXT    "YOUR TURN - SHOTS LEFT "
         BYTE    0
-TX26     TEXT    "YOU SANK THEIR "
+TX26     TEXT    "YOUR TURN - TAKE AIM AND FIRE"
         BYTE    0
-TX27     TEXT    "!"
+TX27     TEXT    "YOU HAVE ALREADY FIRED THERE"
         BYTE    0
-TX28     TEXT    "ENEMY TURN"
+TX28     TEXT    "A HIT!"
         BYTE    0
-TX29     TEXT    "ENEMY FIRES AT "
+TX29     TEXT    "MISS."
         BYTE    0
-TX31     TEXT    " - A HIT!"
+TX30     TEXT    "YOU SANK THEIR "
         BYTE    0
-TX32     TEXT    "ENEMY FIRES AT "
+TX31     TEXT    "!"
         BYTE    0
-TX34     TEXT    " - MISS."
+TX32     TEXT    "ENEMY TURN"
         BYTE    0
-TX35     TEXT    "THEY SANK YOUR "
+TX33     TEXT    "ENEMY FIRES AT "
         BYTE    0
-TX36     TEXT    "!"
+TX35     TEXT    " - A HIT!"
         BYTE    0
-TX37     TEXT    "VICTORY! THE ENEMY FLEET IS SUNK"
+TX36     TEXT    "ENEMY FIRES AT "
         BYTE    0
-TX38     TEXT    "SHOTS "
+TX38     TEXT    " - MISS."
         BYTE    0
-TX39     TEXT    "   HITS "
+TX39     TEXT    "THEY SANK YOUR "
         BYTE    0
-TX40     TEXT    "   PRESS A KEY"
+TX40     TEXT    "!"
         BYTE    0
-TX41     TEXT    "DEFEAT - YOUR FLEET IS SUNK"
+TX41     TEXT    "VICTORY! THE ENEMY FLEET IS SUNK"
         BYTE    0
 TX42     TEXT    "SHOTS "
         BYTE    0
 TX43     TEXT    "   HITS "
         BYTE    0
 TX44     TEXT    "   PRESS A KEY"
+        BYTE    0
+TX45     TEXT    "DEFEAT - YOUR FLEET IS SUNK"
+        BYTE    0
+TX46     TEXT    "SHOTS "
+        BYTE    0
+TX47     TEXT    "   HITS "
+        BYTE    0
+TX48     TEXT    "   PRESS A KEY"
         BYTE    0
 MSGB    BYTE    0
         BYTE    0,0,0,0,0,0,0,0
