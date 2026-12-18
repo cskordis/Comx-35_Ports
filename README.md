@@ -15,6 +15,14 @@ Everything runs in the [Emma 02](https://www.emma02.hobby-site.com/) emulator, a
 
 ## AI Generated projects
 
+### Battle Ship (`AI Generated/Battle Ship/`)
+
+Classic Battleship rules for the COMX-35, written in 1802 machine code with A18 assembly syntax.
+
+- **Files:** assembly source (`BATTLESHIP.ASM`), executable (`BATTLESHIP.comx`), and `BATTLESHIP_Guide.pdf`.
+- **To run:** load `BATTLESHIP.comx` and call `@4500`.
+- See `BATTLESHIP_Guide.pdf` for the player guide.
+
 ### Brick Blitz (`AI Generated/Brick Blitz/`)
 
 A COMX-35 brick-breaking arcade game written in 1802 machine code. The directory includes assembly source (`BLITZ.ASM`), executable (`BLITZ.comx`), DOS and non-DOS disk images (`BLITZ_DOS.img` and `BLITZ_NODOS.img`), and `BRICK_BLITZ_Guide.pdf`.
