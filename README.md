@@ -119,6 +119,9 @@ A COMX-35 climbing and bomb-defusing game for NTSC systems with 32 KB RAM, with 
 - **To run:** load `JUMPMAN.comx` and type `RUN`, or boot a disk image and run `JUMPMAN`.
 - See `JUMPMAN_Guide.pdf` for the player guide and controls.
 
+<img width="360" height="324" alt="JUMPMAN_game" src="https://github.com/user-attachments/assets/4e2171c3-3ab6-4a55-9ec5-de5d243841b1" />
+
+
 ### Lander (`AI Generated/Lander/`)
 
 A lunar-landing game for the COMX-35. The directory includes assembly source (`LANDER.ASM`), executable (`LANDER.comx`), and `LANDER_Guide.pdf`.
