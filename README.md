@@ -15,6 +15,14 @@ Everything runs in the [Emma 02](https://www.emma02.hobby-site.com/) emulator, a
 
 ## AI Generated projects
 
+### Acey Ducey (`AI Generated/Acey Ducey/`)
+
+A COMX-35 implementation of the classic Acey Ducey card betting game, written in 1802 machine code with A18 assembly syntax.
+
+- **Files:** assembly source (`ACEYDUCEY.ASM`), executable (`ACEYDUCEY.comx`), and `ACEYDUCEY_Guide.pdf`.
+- **To run:** load `ACEYDUCEY.comx` and call `@4500`.
+- See `ACEYDUCEY_Guide.pdf` for the player guide.
+
 ### Battle Ship (`AI Generated/Battle Ship/`)
 
 Classic Battleship rules for the COMX-35, written in 1802 machine code with A18 assembly syntax.
@@ -25,6 +33,13 @@ Classic Battleship rules for the COMX-35, written in 1802 machine code with A18 
 
   <img width="360" height="324" alt="BATTLESHIP_game" src="https://github.com/user-attachments/assets/ce7f3fa1-59f8-4dac-a703-e0e8786503c8" />
 
+### Black Jack (`AI Generated/Black Jack/`)
+
+A COMX-35 implementation of the classic blackjack card game, written in 1802 machine code with A18 assembly syntax.
+
+- **Files:** assembly source (`BLACKJACK.ASM`), executable (`BLACKJACK.comx`), and `BLACKJACK_Guide.pdf`.
+- **To run:** load `BLACKJACK.comx` and call `@4500`.
+- See `BLACKJACK_Guide.pdf` for the player guide.
 
 ### Brick Blitz (`AI Generated/Brick Blitz/`)
 
