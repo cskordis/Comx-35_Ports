@@ -112,6 +112,13 @@ A COMX-35 strategy or simulation-style game written in 1802 machine code. The di
 
 <img width="360" height="324" alt="TRAIL_game" src="https://github.com/user-attachments/assets/565c3445-023a-42e4-a831-68f03dacb2d7" />
 
+### Jumpman (`AI Generated/Jumpman/`)
+
+A COMX-35 climbing and bomb-defusing game for NTSC systems with 32 KB RAM, with 30 levels of girders, ladders, and ropes. The directory includes assembly source (`JUMPMAN.ASM`), executable (`JUMPMAN.comx`), DOS and non-DOS disk images (`JUMPMAN_DOS.img` and `JUMPMAN_NODOS.img`), and `JUMPMAN_Guide.pdf`.
+
+- **To run:** load `JUMPMAN.comx` and type `RUN`, or boot a disk image and run `JUMPMAN`.
+- See `JUMPMAN_Guide.pdf` for the player guide and controls.
+
 ### Lander (`AI Generated/Lander/`)
 
 A lunar-landing game for the COMX-35. The directory includes assembly source (`LANDER.ASM`), executable (`LANDER.comx`), and `LANDER_Guide.pdf`.
