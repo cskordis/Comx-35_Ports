@@ -23,6 +23,9 @@ Classic Battleship rules for the COMX-35, written in 1802 machine code with A18 
 - **To run:** load `BATTLESHIP.comx` and call `@4500`.
 - See `BATTLESHIP_Guide.pdf` for the player guide.
 
+  <img width="360" height="324" alt="BATTLESHIP_game" src="https://github.com/user-attachments/assets/ce7f3fa1-59f8-4dac-a703-e0e8786503c8" />
+
+
 ### Brick Blitz (`AI Generated/Brick Blitz/`)
 
 A COMX-35 brick-breaking arcade game written in 1802 machine code. The directory includes assembly source (`BLITZ.ASM`), executable (`BLITZ.comx`), DOS and non-DOS disk images (`BLITZ_DOS.img` and `BLITZ_NODOS.img`), and `BRICK_BLITZ_Guide.pdf`.
