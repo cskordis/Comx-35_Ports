@@ -319,13 +319,14 @@ A COMX-35 recreation of **Time Pilot**, in which the player flies through time f
 - **To run:** load `TIMEPILOT.comx`, then call `@4500`. Press `Space` to start. Use `Left` and `Right` to turn, `Space` to fire, `A` to toggle auto-fire, `M` to toggle sound, and `Esc` to quit.
 - Destroy 32 planes to call the boss, then destroy the boss to advance to the next era.
 
+<img width="360" height="324" alt="TIMEPILOT_game" src="https://github.com/user-attachments/assets/c24262dc-bc55-4d68-b6be-ed80133cd724" />
+
 
 ### The Hobbit (`AI Generated/The Hobbit/`)
 
 A COMX-35 port of **The Hobbit**, including `HOBBIT.comx`, `HOBBIT.img`, and `The_Hobbit_COMX_Guide.pdf`.
 
 <img width="360" height="324" alt="HOBBIT_game" src="https://github.com/user-attachments/assets/1cecab29-9f2f-453d-bc2b-e27e2e223702" />
-
 
 
 ### Trek (`AI Generated/Trek/`)
