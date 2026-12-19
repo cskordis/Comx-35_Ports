@@ -248,6 +248,8 @@ A COMX-35 pinball arcade game written in 1802 machine code with A18 assembly syn
 - **To run:** load `PINBALL.comx`, then type `CALL(@4500)`.
 - See `PINBALL_Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="PINBALL_game" src="https://github.com/user-attachments/assets/e6173c5c-2cf0-4490-b3b9-c524162a8a01" />
+
 
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
