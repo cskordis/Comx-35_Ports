@@ -312,6 +312,14 @@ A COMX-35 flight-themed game similar to 1942. The directory includes assembly so
 <img width="360" height="324" alt="TAILWIND_game" src="https://github.com/user-attachments/assets/1aae953b-ee68-439a-ae8f-815727e2507e" />
 
 
+### Time Pilot (`AI Generated/Time Pilot/`)
+
+A COMX-35 recreation of **Time Pilot**, in which the player flies through time from 1910 to 2001. The directory includes assembly source (`TIMEPILOT.ASM`), the executable (`TIMEPILOT.comx`), and `TIMEPILOT_Guide.pdf`.
+
+- **To run:** load `TIMEPILOT.comx`, then call `@4500`. Press `Space` to start. Use `Left` and `Right` to turn, `Space` to fire, `A` to toggle auto-fire, `M` to toggle sound, and `Esc` to quit.
+- Destroy 32 planes to call the boss, then destroy the boss to advance to the next era.
+
+
 ### The Hobbit (`AI Generated/The Hobbit/`)
 
 A COMX-35 port of **The Hobbit**, including `HOBBIT.comx`, `HOBBIT.img`, and `The_Hobbit_COMX_Guide.pdf`.
