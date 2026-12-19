@@ -241,6 +241,14 @@ Two COMX-35 BASIC versions:
 <img width="360" height="324" alt="OT1978_game" src="https://github.com/user-attachments/assets/274bf015-250e-438f-bed2-95735a0b5643" />
 
 
+### Pinball (`AI Generated/Pinball/`)
+
+A COMX-35 pinball arcade game written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`PINBALL.ASM`), executable (`PINBALL.comx`), and `PINBALL_Guide.pdf`.
+
+- **To run:** load `PINBALL.comx`, then type `CALL(@4500)`.
+- See `PINBALL_Guide.pdf` for the player guide.
+
+
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
 A COMX-35 rescue action game. The directory includes assembly source (`ROTOR.ASM`), executable (`ROTOR.comx`), DOS disk image (`ROTOR_DOS.img`), non-DOS disk image (`ROTOR_NODOS.img`), and `ROTOR Rescue Guide.pdf`.
