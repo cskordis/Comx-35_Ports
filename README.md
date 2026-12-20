@@ -257,6 +257,8 @@ An original COMX-35 brick-breaker written in 1802 machine code with A18 assembly
 - **To run:** load `RICOCHET.comx` and type `CALL(@4500)`.
 - See `RICOCHET_Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="RICOCHET_game" src="https://github.com/user-attachments/assets/18e414f1-8342-46ad-9f8f-1356fa365d11" />
+
 
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
