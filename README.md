@@ -250,6 +250,13 @@ A COMX-35 pinball arcade game written in 1802 machine code with A18 assembly syn
 
 <img width="360" height="324" alt="PINBALL_game" src="https://github.com/user-attachments/assets/e6173c5c-2cf0-4490-b3b9-c524162a8a01" />
 
+### Ricochet (`AI Generated/Ricochet/`)
+
+An original COMX-35 brick-breaker written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`RICOCHET.ASM`), executable (`RICOCHET.comx`), and `RICOCHET_Guide.pdf`. Ricochet is also included in the updated `GAMES3_DOS.img` and `GAMES3_NODOS.img` disk compilations.
+
+- **To run:** load `RICOCHET.comx` and type `CALL(@4500)`.
+- See `RICOCHET_Guide.pdf` for the player guide.
+
 
 ### Rotor Rescue (`AI Generated/Rotor Rescue/`)
 
