@@ -352,9 +352,10 @@ A COMX-35 version of **Trek**, with assembly source (`TREK.ASM`), executable (`T
 - **Emulator:** [Emma 02](https://www.emma02.hobby-site.com/) with a COMX-35 (PAL or NTSC) configuration.
 - **Real hardware:** a COMX-35 with sufficient RAM; AI-generated disk programs may require a disk drive.
 - `.comx` programs can also be loaded from tape with `PLOAD` through a cassette interface.
+- `.hfe` are disk images ready to write with greaseweazle.
 
 ---
 
 ## Legal
 
-The Infocom games are copyright their original rights holders (Infocom / Activision). The Oregon Trail is a trademark of its respective owner, and Super Star Trek is based on the 1978 public BASIC source and is included as a freely distributable recreation.
+The Infocom games are copyright their original rights holders (Infocom / Activision). Super Star Trek is based on the 1978 public BASIC source and is included as a freely distributable recreation.
