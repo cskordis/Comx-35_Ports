@@ -241,6 +241,14 @@ Two COMX-35 BASIC versions:
 <img width="360" height="324" alt="OT1978_game" src="https://github.com/user-attachments/assets/274bf015-250e-438f-bed2-95735a0b5643" />
 
 
+### Patience (`AI Generated/Patience/`)
+
+A COMX-35 solitaire card game written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`PATIENCE.ASM`), executable (`PATIENCE.comx`), and `PATIENCE_Guide.pdf`.
+
+- **To run:** load `PATIENCE.comx`, then type `CALL(@4500)`.
+- See `PATIENCE_Guide.pdf` for the player guide.
+
+
 ### Pinball (`AI Generated/Pinball/`)
 
 A COMX-35 pinball arcade game written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`PINBALL.ASM`), executable (`PINBALL.comx`), and `PINBALL_Guide.pdf`.
