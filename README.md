@@ -316,6 +316,13 @@ An original rock-blasting arcade game for the COMX-35, written in 1802 machine c
 
 <img width="360" height="324" alt="SPROCKS_game" src="https://github.com/user-attachments/assets/54e11626-a216-4776-9791-dc591e3baef9" />
 
+### Star Fall (`AI Generated/Star Fall/`)
+
+An original COMX-35 space shooter with new code, graphics, and sound. The directory includes assembly source (`STARFALL.ASM`), executable (`STARFALL.comx`), and `STARFALL_Guide.pdf`.
+
+- **To run:** load `STARFALL.comx`, then type `CALL(@4500)`.
+- See `STARFALL_Guide.pdf` for gameplay instructions.
+
 ### Star Legion (`AI Generated/Star Legion/`)
 
 A COMX-35 space strategy and exploration program. The directory includes assembly source (`LEGION.ASM`), executable (`LEGION.comx`), disk image (`LEGION.img`), and `STAR LEGION Guide.pdf`.
