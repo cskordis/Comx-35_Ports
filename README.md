@@ -323,6 +323,9 @@ An original COMX-35 space shooter with new code, graphics, and sound. The direct
 - **To run:** load `STARFALL.comx`, then type `CALL(@4500)`.
 - See `STARFALL_Guide.pdf` for gameplay instructions.
 
+<img width="360" height="324" alt="STARFALL_game" src="https://github.com/user-attachments/assets/6b68e116-b2c2-45a1-b618-de3e1e2cc95c" />
+
+
 ### Star Legion (`AI Generated/Star Legion/`)
 
 A COMX-35 space strategy and exploration program. The directory includes assembly source (`LEGION.ASM`), executable (`LEGION.comx`), disk image (`LEGION.img`), and `STAR LEGION Guide.pdf`.
