@@ -248,6 +248,8 @@ A COMX-35 solitaire card game written in 1802 machine code with A18 assembly syn
 - **To run:** load `PATIENCE.comx`, then type `CALL(@4500)`.
 - See `PATIENCE_Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="PATIENCE_game" src="https://github.com/user-attachments/assets/1b747a22-7874-43bb-a405-65699a15ee3f" />
+
 
 ### Pinball (`AI Generated/Pinball/`)
 
