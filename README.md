@@ -231,6 +231,8 @@ An original climbing game for the COMX-35 NTSC system with 32 KB RAM. Play as a 
 - **To run:** load `NINE.comx`, then type `RUN`, or boot a disk and run `NINE`.
 - See `NINE_Guide.pdf` for controls, gameplay, scoring, and loading instructions.
 
+<img width="360" height="324" alt="NINE_game" src="https://github.com/user-attachments/assets/5719f08e-ea7c-40d0-8821-34542d3daa4e" />
+
 
 ### Orbital War (`AI Generated/Orbital War/`)
 
