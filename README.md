@@ -222,6 +222,16 @@ An original mine-clearing game for the COMX-35, written in 1802 machine code wit
 <img width="360" height="324" alt="MINEFIELD_game" src="https://github.com/user-attachments/assets/486b7060-f0aa-4890-adea-fac536c7b643" />
 
 
+### Nine Lives (`AI Generated/Nine Lives/`)
+
+An original climbing game for the COMX-35 NTSC system with 32 KB RAM. Play as a ginger cat climbing a brick apartment building, entering lit windows, and completing rooms before time runs out.
+
+- **Files:** assembly source (`NINE.ASM`), executable (`NINE.comx`), and `NINE_Guide.pdf`.
+- **Rooms:** Kitchen, Yarn, and Laser, each with a 60-second clock and a floor hazard.
+- **To run:** load `NINE.comx`, then type `RUN`, or boot a disk and run `NINE`.
+- See `NINE_Guide.pdf` for controls, gameplay, scoring, and loading instructions.
+
+
 ### Orbital War (`AI Generated/Orbital War/`)
 
 A COMX-35 space strategy game. The directory includes assembly source, executable, disk image, and player guide.
