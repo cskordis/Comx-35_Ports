@@ -144,6 +144,8 @@ An original hex-board strategy game for the COMX-35, written in 1802 machine cod
 - **Modes:** one player (you are red) or two players, with Easy, Normal, and Hard difficulty levels.
 - See `HEXSPORE_Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="HEXSPORE_game" src="https://github.com/user-attachments/assets/75468afc-d28b-4d80-a498-e1637ba1df6a" />
+
 
 ### Iron Trail (`AI Generated/Iron Trail/`)
 
