@@ -134,6 +134,17 @@ An original knight-and-ghouls action game for the COMX-35, written in 1802 machi
 <img width="360" height="324" alt="GRAVE_game" src="https://github.com/user-attachments/assets/bbbd816e-56f9-4dbd-b915-f94c3be1ff61" />
 
 
+### Hexspore (`AI Generated/Hexspore/`)
+
+An original hex-board strategy game for the COMX-35, written in 1802 machine code with A18 assembly syntax. Red and green colonies compete for the honeycomb: grow a spore into an adjacent cell or leap two cells, converting enemy spores around the landing cell.
+
+- **Files:** assembly source (`HEXSPORE.ASM`), executable (`HEXSPORE.comx`), and `HEXSPORE_Guide.pdf`.
+- **To run:** load `HEXSPORE.comx` and call `@4500`.
+- **Controls:** arrow keys move the cursor, Space or Return selects a spore and destination, and Esc cancels. Press `M` to toggle sound.
+- **Modes:** one player (you are red) or two players, with Easy, Normal, and Hard difficulty levels.
+- See `HEXSPORE_Guide.pdf` for the player guide.
+
+
 ### Iron Trail (`AI Generated/Iron Trail/`)
 
 A COMX-35 strategy or simulation-style game written in 1802 machine code. The directory includes assembly source (`TRAIL.ASM`), executable (`TRAIL.comx`), DOS and non-DOS disk images (`TRAIL_DOS.img` and `TRAIL_NODOS.img`), and `IRON_TRAIL_Guide.pdf`.
