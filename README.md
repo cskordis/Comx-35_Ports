@@ -224,6 +224,16 @@ A COMX-35 recreation of **Manic Miner**. The directory contains the executable `
 <img width="360" height="324" alt="MANIC_game" src="https://github.com/user-attachments/assets/04e2db0a-45a0-4268-938f-8ff3eadce32a" />
 
 
+### Marble Solitaire (`AI Generated/Marble Solitaire/`)
+
+A COMX-35 implementation of classic marble solitaire, written in 1802 machine code with A18 assembly syntax. Choose from eight board layouts: Classic, Cross, Plus, Fireplace, Pyramid, Arrow, Diamond, and European.
+
+- **Files:** assembly source (`MARBLES.ASM`), executable (`MARBLES.comx`), and `MARBLES_Guide.pdf`.
+- **To run:** load `MARBLES.comx`, then type `CALL(@4500)`.
+- **Controls:** arrow keys move the cursor, Space picks a marble and its destination hole, `U` undoes a move, `R` restarts, `M` toggles sound, and `Esc` cancels or exits.
+- See `MARBLES_Guide.pdf` for the player guide.
+
+
 ### Mine Field (`AI Generated/Mine Field/`)
 
 An original mine-clearing game for the COMX-35, written in 1802 machine code with A18 assembly syntax.
