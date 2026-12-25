@@ -233,6 +233,8 @@ A COMX-35 implementation of classic marble solitaire, written in 1802 machine co
 - **Controls:** arrow keys move the cursor, Space picks a marble and its destination hole, `U` undoes a move, `R` restarts, `M` toggles sound, and `Esc` cancels or exits.
 - See `MARBLES_Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="MARBLES_game" src="https://github.com/user-attachments/assets/cf6adb47-4b29-4b33-8473-0e469e71d62b" />
+
 
 ### Mine Field (`AI Generated/Mine Field/`)
 
