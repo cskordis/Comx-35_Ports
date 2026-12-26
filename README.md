@@ -78,6 +78,8 @@ An original four-in-a-row strategy game for the COMX-35, written in 1802 machine
 - **Controls:** use the left and right arrow keys to select a column, and Space, Return, or Down to drop a piece. Press `M` to toggle sound and `Esc` to go back.
 - See `DROPFOUR Guide.pdf` for the player guide.
 
+<img width="360" height="324" alt="DROPFOUR_game" src="https://github.com/user-attachments/assets/5d962e86-2190-4523-ada2-23cfa73b936e" />
+
 ### Eleven (`AI Generated/Eleven/`)
 
 An original sliding-tile puzzle for the COMX-35, written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`ELEVEN.ASM`), executable (`ELEVEN.comx`), and `ELEVEN_Guide.pdf`.
