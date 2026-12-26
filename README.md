@@ -276,6 +276,9 @@ An original oil-rig platform game for the COMX-35, with new code, graphics, and 
 - **To run:** load `OILRIG.comx` and call `@4500`.
 - See `OILRIG_Guide.pdf` for the player guide.
 
+<img width=360" height="324" alt="OILRIG_game" src="https://github.com/user-attachments/assets/aeef3959-5631-4575-8af1-7f0de05295a7" />
+
+
 ### Orbital War (`AI Generated/Orbital War/`)
 
 A COMX-35 space strategy game. The directory includes assembly source, executable, disk image, and player guide.
