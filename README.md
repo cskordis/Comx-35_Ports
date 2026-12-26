@@ -69,6 +69,15 @@ A COMX-35 recreation of the arcade-style moon rover game like Moon Buggy. The di
 
 <img width="360" height="324" alt="CRATER_game" src="https://github.com/user-attachments/assets/07ea1ea4-456f-47e5-8da9-f1bdd1d9b006" />
 
+### Drop Four (`AI Generated/Drop Four/`)
+
+An original four-in-a-row strategy game for the COMX-35, written in 1802 machine code with A18 assembly syntax. Play against the computer at Easy, Normal, or Hard level, or compete with a second player.
+
+- **Files:** assembly source (`DROPFOUR.ASM`), executable (`DROPFOUR.comx`), and `DROPFOUR Guide.pdf`.
+- **To run:** load `DROPFOUR.comx`, then type `CALL(@4500)`.
+- **Controls:** use the left and right arrow keys to select a column, and Space, Return, or Down to drop a piece. Press `M` to toggle sound and `Esc` to go back.
+- See `DROPFOUR Guide.pdf` for the player guide.
+
 ### Eleven (`AI Generated/Eleven/`)
 
 An original sliding-tile puzzle for the COMX-35, written in 1802 machine code with A18 assembly syntax. The directory includes assembly source (`ELEVEN.ASM`), executable (`ELEVEN.comx`), and `ELEVEN_Guide.pdf`.
