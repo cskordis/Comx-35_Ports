@@ -269,6 +269,12 @@ An original climbing game for the COMX-35 NTSC system with 32 KB RAM. Play as a 
 
 <img width="360" height="324" alt="NINE_game" src="https://github.com/user-attachments/assets/5719f08e-ea7c-40d0-8821-34542d3daa4e" />
 
+### Oil Rig (`AI Generated/Oil Rig/`)
+
+An original oil-rig platform game for the COMX-35, with new code, graphics, and sound. The directory includes assembly source (`OILRIG.ASM`), executable (`OILRIG.comx`), and `OILRIG_Guide.pdf`.
+
+- **To run:** load `OILRIG.comx` and call `@4500`.
+- See `OILRIG_Guide.pdf` for the player guide.
 
 ### Orbital War (`AI Generated/Orbital War/`)
 
